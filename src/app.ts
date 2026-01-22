@@ -38,5 +38,3 @@ app.get('/players/:id', (req, res) => {
 
 
 export default app;
-
-1111// Calculate performance rating for a player by ID
